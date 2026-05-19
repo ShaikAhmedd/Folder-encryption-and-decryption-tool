@@ -1,0 +1,7 @@
+.venv/
+
+# Web page of fruits (HTML example)
+fruits.html
+index.html
+/static/fruits.css
+/static/fruits.js
